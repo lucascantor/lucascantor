@@ -8,7 +8,7 @@ I also spend my time building small iOS apps as [Kindred Code](https://kindredco
 
 ## Elsewhere
 
-Where else to find me online
+Find me online
 
 <table>
     <tr>
@@ -30,7 +30,7 @@ Where else to find me online
 
 ## Ask me about
 
-Interests and/or Expertise
+Interests and expertise
 
 <table>
     <tr>
