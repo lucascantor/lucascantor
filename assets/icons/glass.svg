@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- glass glyph as drawn on lucascantor.com -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 30 30">
+  <style>
+    path { fill: #3d6440; }
+    @media (prefers-color-scheme: dark) {
+      path { fill: #a3cda0; }
+    }
+  </style>
+  <path fill-rule="evenodd" d="M10.8756 0.078v23.896C4.7754 23.407 0 18.2742 0 12.026 0 5.7777 4.7754 0.6448 10.8756 0.078zM23.9769 12.7762c-0.3641 5.9043-4.998 10.6533-10.8517 11.1976l-2e-4-11.1978z"/>
+</svg>
