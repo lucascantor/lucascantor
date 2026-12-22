@@ -1,6 +1,4 @@
-<div align="center">
-    <h1 align="center">Lucas Cantor</h1>
-</div>
+# Hello!
 
 I'm Lucas ([he/him](https://en.pronouns.page/@lucascantor)), an information security engineer in Berkeley, California. I spend my working hours on identity, devices, and the infrastructure underneath them, trying to make the right thing the easy thing.
 
@@ -14,7 +12,7 @@ Find me online
     <tr>
         <td align="center" valign="top" width="144"><a href="https://lucascantor.com"><img src="./assets/icons/house.svg" alt="" width="40" height="40" /><br />Website</a></td>
         <td align="center" valign="top" width="144"><a href="https://lucascantor.com/now"><img src="./assets/icons/clock.svg" alt="" width="40" height="40" /><br />Now</a></td>
-        <td align="center" valign="top" width="144"><a href="https://kindredcode.com"><img src="./assets/icons/code.svg" alt="" width="40" height="40" /><br />Kindred Code</a></td>
+        <td align="center" valign="top" width="144"><a href="https://lucascantor.com/proofs/"><img src="./assets/icons/certificate.svg" alt="" width="40" height="40" /><br />Proofs</a></td>
     </tr>
     <tr>
         <td align="center" valign="top" width="144"><a href="https://social.lol/@lucas" rel="me"><img src="./assets/icons/mastodon.svg" alt="" width="40" height="40" /><br />Mastodon</a></td>
@@ -23,8 +21,8 @@ Find me online
     </tr>
     <tr>
         <td align="center" valign="top" width="144"><a href="https://spectra.video/a/lucas" rel="me"><img src="./assets/icons/video.svg" alt="" width="40" height="40" /><br />PeerTube</a></td>
-        <td align="center" valign="top" width="144"><a href="https://home.omg.lol/lookup/lucas" rel="me"><img src="./assets/icons/prami.svg" alt="" width="40" height="40" /><br />omg.lol</a></td>
-        <td align="center" valign="top" width="144"><a href="https://lucascantor.com/verify/"><img src="./assets/icons/certificate.svg" alt="" width="40" height="40" /><br />Verify</a></td>
+        <td align="center" valign="top" width="144"><a href="https://lucas.omg.lol" rel="me"><img src="./assets/icons/prami.svg" alt="" width="40" height="40" /><br />omg.lol</a></td>
+        <td align="center" valign="top" width="144"><a href="https://kindredcode.com"><img src="./assets/icons/code.svg" alt="" width="40" height="40" /><br />Kindred Code</a></td>
     </tr>
 </table>
 
@@ -36,7 +34,7 @@ Interests and expertise
     <tr>
         <td align="center" valign="top" width="144"><a href="https://en.wikipedia.org/wiki/Identity_and_access_management"><img src="./assets/icons/fingerprint.svg" alt="" width="40" height="40" /><br />Identity</a></td>
         <td align="center" valign="top" width="144"><a href="https://en.wikipedia.org/wiki/Zero_trust_architecture"><img src="./assets/icons/shield-halved.svg" alt="" width="40" height="40" /><br />Zero Trust</a></td>
-        <td align="center" valign="top" width="144"><a href="https://en.wikipedia.org/wiki/Infrastructure_as_code"><img src="./assets/icons/layer-group.svg" alt="" width="40" height="40" /><br />Infra as Code</a></td>
+        <td align="center" valign="top" width="144"><a href="https://en.wikipedia.org/wiki/Infrastructure_as_code"><img src="./assets/icons/server.svg" alt="" width="40" height="40" /><br />Infra as Code</a></td>
     </tr>
     <tr>
         <td align="center" valign="top" width="144"><a href="https://en.wikipedia.org/wiki/No-code_development_platform"><img src="./assets/icons/wand-magic-sparkles.svg" alt="" width="40" height="40" /><br />No-Code</a></td>
@@ -49,5 +47,7 @@ Interests and expertise
     <br />
     <img src="./assets/favicon.svg" alt="" width="24" />
     <br />
-    <sub>Licensed under the <a href="./LICENSE">GPL v3</a>. Icons from <a href="https://fontawesome.com">Font Awesome Free</a>, CC BY 4.0.</sub>
+    <sub>Licensed under <a href="https://www.gnu.org/licenses/gpl-3.0.en.html#license-text">GPL v3</a>.
+    <br />
+    Icons from <a href="https://fontawesome.com">Font Awesome Free</a>, CC BY 4.0.</sub>
 </div>
