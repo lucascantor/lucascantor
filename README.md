@@ -49,5 +49,5 @@ Interests and expertise
     <br />
     <sub>Licensed under <a href="https://www.gnu.org/licenses/gpl-3.0.en.html#license-text">GPL v3</a>.
     <br />
-    Icons from <a href="https://fontawesome.com">Font Awesome Free</a>, CC BY 4.0.</sub>
+    Icons from <a href="https://fontawesome.com">Font Awesome</a>, <a href="https://omg.lol">omg.lol</a>, and <a href="https://parakeet.co/stock-icons/">Parakeet</a>.</sub>
 </div>
